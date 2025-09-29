@@ -1,16 +1,13 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "psychology-registry-algeria",
-  "compatibility_date": "2025-09-28",
-  "pages_build_output_dir": "./dist",
-  "compatibility_flags": [
-    "nodejs_compat"
-  ],
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "psychology-registry-algeria",
-      "database_id": "PLACEHOLDER_DATABASE_ID"
-    }
-  ]
+  "type": "javascript",
+  "account_id": "ab54cdc1fdb0280b18dc358898ba6981", // ÷⁄ Â‰« —ﬁ„ Õ”«»ﬂ ›Ì Cloudflare
+  "workers_dev": true,
+  "compatibility_date": "2025-09-29",
+  "build": {
+    "command": "npm run build",
+    "directory": "dist"
+  }
+  // ≈–« ·«  Õ «Ã ﬁ«⁄œ… »Ì«‰« ° Ì„ﬂ‰ ≈“«·… √Ê  ⁄·Ìﬁ «·”ÿ— «· «·Ì
+  // "database_id": "PLACEHOLDER_DATABASE_ID"
 }
