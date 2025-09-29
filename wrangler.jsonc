@@ -1,13 +1,10 @@
 {
   "name": "psychology-registry-algeria",
   "type": "javascript",
-  "account_id": "ab54cdc1fdb0280b18dc358898ba6981", // ÷⁄ Â‰« —ﬁ„ Õ”«»ﬂ ›Ì Cloudflare
+  "account_id": "ab54cdc1fdb0280b18dc358898ba6981",
   "workers_dev": true,
   "compatibility_date": "2025-09-29",
   "build": {
     "command": "npm run build",
     "directory": "dist"
-  }
-  // ≈–« ·«  Õ «Ã ﬁ«⁄œ… »Ì«‰« ° Ì„ﬂ‰ ≈“«·… √Ê  ⁄·Ìﬁ «·”ÿ— «· «·Ì
-  // "database_id": "PLACEHOLDER_DATABASE_ID"
-}
+
