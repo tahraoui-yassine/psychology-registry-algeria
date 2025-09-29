@@ -9,18 +9,18 @@
     "deploy": "npm run build && wrangler pages deploy dist --project-name psychology-registry-algeria",
     "cf-typegen": "wrangler types --env-interface CloudflareBindings",
     "db:migrate:local": "wrangler d1 migrations apply psychology-registry-algeria --local",
-    "db:migrate:prod": "wrangler d1 migrations apply psychology-registry-algeria",
     "db:seed": "wrangler d1 execute psychology-registry-algeria --local --file=./seed.sql",
     "db:reset": "rm -rf .wrangler/state/v3/d1 && npm run db:migrate:local && npm run db:seed",
-    "db:console:local": "wrangler d1 execute psychology-registry-algeria --local",
     "clean-port": "fuser -k 3000/tcp 2>/dev/null || true",
+    "db:migrate:prod": "wrangler d1 migrations apply psychology-registry-algeria",
+    "db:console:local": "wrangler d1 execute psychology-registry-algeria --local",
     "test": "curl http://localhost:3000"
   },
   "dependencies": {
     "hono": "^4.9.9"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241011.0",
+    "@cloudflare/workers-types": "^4.20250927.0",
     "@hono/vite-build": "^1.2.0",
     "@hono/vite-dev-server": "^0.18.2",
     "vite": "^6.3.5",
